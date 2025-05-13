@@ -233,3 +233,6 @@ MyClient.Disconnect();
 fprintf( 'Unloading SDK...' );
 Client.UnloadViconDataStreamSDK();
 fprintf( 'done\n' );
+
+% Print latency
+fprintf(['Average Latency: ' num2str(mean(latency)) '[s] \n' 'Std: ' num2str(std(latency)) '[s] \n']);
