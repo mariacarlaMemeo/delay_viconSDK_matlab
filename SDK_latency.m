@@ -43,6 +43,11 @@ while ~MyClient.IsConnected().Connected
 end
 fprintf( '\n' );
 
+% Enable some different data types
+MyClient.EnableSegmentData();
+MyClient.EnableMarkerData();
+MyClient.EnableUnlabeledMarkerData();
+
 % Set the streaming mode
 MyClient.SetStreamMode( StreamMode.ClientPull );
 % MyClient.SetStreamMode( StreamMode.ClientPullPreFetch );
